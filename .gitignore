@@ -1,2 +1,16 @@
+# Environment Variables
 .env
+
+# Python
 __pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# IDEs and OS
+.vscode/
+.DS_Store

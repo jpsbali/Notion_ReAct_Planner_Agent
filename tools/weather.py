@@ -20,9 +20,5 @@ def get_weather(city: str)-> dict:
         temp = date["current"]["temperature_2m"]
         return {"city":city, "temp":temp, "unit":"C"}
 
-
-
-
-
     except Exception as e:
         return {"error":str(e)}
